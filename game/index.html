@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Duel — a card game of the longest night</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='11' ry='14' fill='%23ff9d2f'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b0819; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; border-radius: 6px;
+    box-shadow: 0 18px 70px rgba(0,0,0,0.75); cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/state.js"></script>
+<script src="src/play.js"></script>
+<script src="src/render-cards.js"></script>
+<script src="src/render-board.js"></script>
+<script src="src/render-ui.js"></script>
+<script src="src/render-screens.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
